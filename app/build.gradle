@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.muzyorak.starriver'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.muzyorak.starriver'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
